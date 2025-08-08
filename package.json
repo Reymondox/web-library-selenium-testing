@@ -1,0 +1,21 @@
+{
+  "name": "selenium-testing",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "mocha --reporter mochawesome --require @babel/register --timeout 20000"
+  },
+  "author": "Reymon Ruiz Reyes",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "selenium-webdriver": "^4.34.0"
+  },
+  "devDependencies": {
+    "@babel/register": "^7.27.1",
+    "mocha": "^11.7.1",
+    "mochawesome": "^7.1.3"
+  }
+}
